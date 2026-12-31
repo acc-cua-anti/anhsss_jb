@@ -1,0 +1,23 @@
+{
+  "command": "node",
+  "args": [
+    "server.mjs"
+  ],
+  "description": "Bảng điều khiển thanh bên AgArmor: bật/tắt nhanh, chỉnh chế độ, đổi Frame và xem thống kê proxy trực tiếp",
+  "display_name": "AgArmor",
+  "has_web_ui": true,
+  "agent_permissions": {
+    "allows_user_interactions": false
+  },
+  "restart_policy": "always",
+  "ui_config": {
+    "display_name": "AgArmor",
+    "views": [
+      {
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE",
+        "path": "/",
+        "title": "AgArmor"
+      }
+    ]
+  }
+}

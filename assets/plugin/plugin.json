@@ -1,0 +1,7 @@
+{
+  "name": "agarmor",
+  "displayName": "AgArmor · Điều khiển",
+  "version": "4.0.6",
+  "description": "Bảng điều khiển thanh bên AgArmor: bật/tắt nhanh proxy, chọn chế độ, đổi Frame và theo dõi thống kê trực tiếp.",
+  "logo": "logo.svg"
+}
